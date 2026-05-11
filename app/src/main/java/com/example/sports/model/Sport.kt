@@ -24,11 +24,11 @@ import androidx.annotation.StringRes
  */
 data class Sport(
     val id: Int,
-    @StringRes val titleResourceId: Int,
-    @StringRes val subtitleResourceId: Int,
+    @param:StringRes val titleResourceId: Int,
+    @param:StringRes val subtitleResourceId: Int,
     val playerCount: Int,
     val olympic: Boolean,
-    @DrawableRes val imageResourceId: Int,
-    @DrawableRes val sportsImageBanner: Int,
-    @StringRes val sportDetails: Int
+    @param:DrawableRes val imageResourceId: Int,
+    @param:DrawableRes val sportsImageBanner: Int,
+    @param:StringRes val sportDetails: Int
 )
